@@ -17,7 +17,6 @@ function updateVolume() {
 
 window.addEventListener("load", function() {
 	console.log("Good job opening the window");
-	updateVolume();
 });
 
 document.querySelector("#play").addEventListener("click", function() {
